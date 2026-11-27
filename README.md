@@ -162,6 +162,19 @@
 
 ---
 
+## 本地构建文档站点
+
+使用 Hugo **0.156.0 extended** 和 Node.js **24.13.0 或更高版本**：
+
+```sh
+npm install
+npm run build
+```
+
+GitHub Actions 与 Netlify 固定使用相同的 Hugo 版本。当前 Thulite 主题仍使用 LibSass，而 Hugo 0.170.0 已移除该编译器；升级 Hugo 前需先将主题迁移到 Dart Sass，并安装对应编译器。
+
+---
+
 ## 📋 许可证
 
 MIT License - 更多详情见 LICENSE 文件

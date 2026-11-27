@@ -30,7 +30,8 @@ jobs:
       - name: 🛠️ 安装 Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          # Keep in sync with netlify.toml until the theme migrates from LibSass.
+          hugo-version: '0.156.0'
           extended: true
 
       - name: 📦 安装 Node.js 依赖
@@ -39,7 +40,7 @@ jobs:
 
       - name: 🏗️ 执行构建
         # 增加 --gc (垃圾回收) 确保清理旧资源
-        run: npm run build -- --gc --minify
+        run: npm run build
 
       - name: 🌐 部署到 GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
