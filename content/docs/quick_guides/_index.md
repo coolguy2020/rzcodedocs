@@ -6,7 +6,7 @@ summary: "快速开始指南，帮助你快速上手软宝宝完成软著申请�
 weight: 10
 lead: "按当前任务选择一篇指南，完成第一次文档生成。"
 date: 2026-03-22T08:00:00+08:00
-lastmod: 2026-09-24T00:00:00+08:00
+lastmod: 2026-12-14T00:00:00+08:00
 draft: false
 layout: "single"
 type: "docs"
@@ -31,6 +31,10 @@ params:
 ## 想检查代码中的 AIGC 风险
 
 了解[AIGC 预检查指南](/rzcodedocs/docs/quick_guides/aigc_precheck/)，在提交软著申请前提前发现潜在 AIGC 特征与风险。
+
+## 希望由工程师协助降低 AIGC 特征
+
+了解[源代码文档降 AIGC 线下服务](/rzcodedocs/docs/quick_guides/deaigc_offline_service/)，由软宝宝工程师通过多轮生成与预检迭代，交付降 AIGC 后的源代码文档。
 
 ## 不方便上传源码
 
